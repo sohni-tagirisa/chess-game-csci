@@ -1,2 +1,18 @@
-# chess-game-csci
-a chess game created for a CSCI project at USC
+# Mini Chess: CS 103 Portfolio Project
+
+## Project Overview
+
+This is a command-line Mini Chess game on a 5x5 board.
+Two players take turns moving chess pieces according to simplified
+movement rules, and the game ends when one player captures the
+opposing King.
+
+You should compile the code, and you can run this with ./chess. 
+
+Enhancements: 
+- HumanPlayer and RandomAIPlayer classes
+- Human vs. AI gameplay
+- Captured-piece statistic
+- Error message with suggestions 
+- Restart game functionality
+
